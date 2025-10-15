@@ -30,9 +30,6 @@ This notebook is part of Elevvo Pathway's NLP internship (Task 4)
 5) **Visualization with displaCy**
    - Renders entity highlights on held-out texts for quick qualitative checks (boundary issues, label confusions).
 
-6) **(Optional) Rule-Based Layer**
-   - The notebook focuses on the model-based spaCy NER. A lightweight **rule-based** layer (e.g., `EntityRuler`) can be added as a next step for high-precision patterns (honorifics, geo-suffixes).
-
 ---
 
 ## 📊 Results
