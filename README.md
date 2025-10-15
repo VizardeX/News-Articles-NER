@@ -1,4 +1,5 @@
-# News Articles NER — spaCy (CoNLL2003)
+# Named Entity Recognition (NER) from 
+News Articles
 
 This repository contains a single Jupyter notebook that trains a **custom spaCy NER** model on the **CoNLL2003** newswire dataset to extract **PER, ORG, LOC, MISC** entities. The notebook implements a full, reproducible pipeline: data parsing from BIO tags -> span construction -> model training -> span-level evaluation -> visual inspection with **displaCy**.
 
